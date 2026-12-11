@@ -1,32 +1,30 @@
 {
-  "versione": "1.36.0",
+  "versione": "1.37.0",
   "data": "2026-12-11",
-  "titolo": "In palestra e a casa",
+  "titolo": "Viola e notifiche",
   "novita": [
     {
-      "titolo": "Lo stesso archivio su due computer",
-      "testo": "Sul computer che ha i dati apri Impostazioni › «Più computer», scegli una cartella che i due computer vedono (per esempio quella di Google Drive) e premi «Metti in comune». Sull'altro computer installa Google Drive con lo stesso account e il programma, poi in «Più computer» scegli la stessa cartella e premi «Collega questo computer».",
-      "vai": "impostazioni/computer"
+      "titolo": "Un nuovo stile: Viola",
+      "testo": "Lo stile del video che hai mandato: menu indaco, riquadri bianchi arrotondati, viola e oro, finestre che compaiono con una dissolvenza. Da oggi è lo stile di partenza, anche alla prima apertura. Se usavi un altro stile, in Home trovi «Torna allo stile di prima»; si cambia quando vuoi da Altro › Impostazioni › Aspetto.",
+      "vai": "impostazioni/aspetto"
     },
     {
-      "titolo": "Chi apre lavora",
-      "testo": "Apri il programma in palestra: prende l'ultimo lavoro fatto a casa e da quel momento si lavora lì, senza domande. La sera a casa succede lo stesso. Se l'altro computer è rimasto aperto ma nessuno lo tocca da 10 minuti, si lavora lo stesso; se qualcuno ci sta lavorando proprio adesso, qui vedi i dati aggiornati in sola lettura, con «Lavora qui lo stesso»."
+      "titolo": "Il saluto in Home",
+      "testo": "In cima alla Home un buongiorno (o buon pomeriggio, o buonasera) dice quante cose ti servono oggi e mostra le prime tre: un clic e sei nella pagina giusta.",
+      "vai": "inizio"
     },
     {
-      "titolo": "Niente si perde",
-      "testo": "Se un computer si spegne prima che Google Drive abbia mandato l'ultimo salvataggio, alla riapertura il programma tiene da parte la sua versione tra le copie e in Home › Da fare elenca le modifiche da rifare, con «Segna come rifatte». Un modulo lasciato aperto senza salvare trattiene i dati arrivati dall'altro computer: la striscia in alto lo dice, e arrivano appena lo chiudi. Passando il mouse sul segno «in comune», in alto, vedi quando sono arrivati gli ultimi dati."
+      "titolo": "La campanella",
+      "testo": "In alto, accanto al punto di domanda, la campanella raccoglie le cose urgenti: un aggiornamento da installare («È disponibile la versione …: vuoi installarla?»), una copia non riuscita, le modifiche da rifare, il riepilogo delle scadenze del mattino. Ogni avviso ha il suo pulsante e «Urgenti» mostra solo quelli urgenti. Se dici di sì, gli avvisi arrivano anche quando il programma è ridotto a icona."
     },
     {
-      "titolo": "L'assistente sa di più",
-      "testo": "«Posso lavorare da casa?», «chi sta lavorando?», «quanto ho incassato la settimana scorsa?», «chi ha meno di 6 anni?», «chi compie 18 anni quest'anno?», «chi ho inserito oggi?», «allieve archiviate», «codici fiscali da controllare», «chi non ha la liberatoria?», «come cancello un pagamento?».",
-      "vai": "assistente"
+      "titolo": "Avvisi sul telefono",
+      "testo": "In Impostazioni › Notifiche puoi accendere gli avvisi sul telefono con l'app gratuita ntfy: copi un nome, lo scrivi nell'app e mandi un avviso di prova. Sul telefono arrivano solo frasi generiche con dei numeri, mai i nomi delle allieve. Restano spenti finché non li accendi tu.",
+      "vai": "impostazioni/notifiche"
     }
   ],
-  "correzioni": [
-    "Le allieve archiviate non compaiono più tra le scadenze degli abbonamenti, nei numeri della Home e nel consiglio dell'assistente «avvisa i genitori» (dagli avvisi e dai certificati erano già escluse).",
-    "Se la cartella dei dati di questo computer è sincronizzata con un altro (per esempio Documenti dentro OneDrive con lo stesso account), il programma se ne accorge e lo chiede una volta: due programmi che scrivono lo stesso file possono perdere dati. Per lavorare su due computer c'è «Più computer»."
-  ],
-  "file": "GymArtSegreteria-1.36.0.exe",
-  "sha256": "cc8d16effd915b458c2f1bce8042a65d288a4e7ca8a8350ad06ee0cc782f5474",
-  "dimensione": 10468864
+  "correzioni": [],
+  "file": "GymArtSegreteria-1.37.0.exe",
+  "sha256": "3fe0e5ab7f7b740d071e2dabb5321501c3f37e8f7c178506447520ce244f7fff",
+  "dimensione": 10535424
 }
