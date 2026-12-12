@@ -1,15 +1,48 @@
 {
-  "versione": "1.37.1",
-  "data": "2026-12-11",
-  "titolo": "Pagine più pronte",
+  "versione": "1.38.0",
+  "data": "2026-12-12",
+  "titolo": "Sportello più chiaro",
   "novita": [
     {
-      "titolo": "Gli elenchi lunghi si aprono subito",
-      "testo": "Allieve, Iscrizioni e Certificati mostrano subito le prime righe e aggiungono le altre un attimo dopo, mentre leggi: il programma non si ferma più per un momento a ogni clic nel menu. Le righe sono le stesse di prima, e «mostra tutte» funziona come sempre."
+      "titolo": "Registra pagamento sa chi è aperto",
+      "testo": "Se sei nella scheda di un'allieva o in un'iscrizione, «Registra pagamento» in alto (o Alt+P) propone già lei, e quell'iscrizione. Se devi pagare per un'altra, la cambi nella finestra."
+    },
+    {
+      "titolo": "Importo, Metodo, Data",
+      "testo": "Nella pagina dell'iscrizione il modulo «Nuovo pagamento» ha i campi come la finestra (Importo, Metodo, Data) e, se in Preferenze non c'è un metodo, propone quello dell'ultimo pagamento della famiglia: controllalo prima di salvare."
+    },
+    {
+      "titolo": "«Registra» in Da incassare",
+      "testo": "Ogni riga di Pagamenti › Da incassare ha il suo pulsante «Registra»: apre la finestra del pagamento per quell'iscrizione.",
+      "vai": "pagamenti/da-incassare"
+    },
+    {
+      "titolo": "«Non rinnova» negli abbonamenti scaduti",
+      "testo": "In Scadenze, sugli abbonamenti già scaduti, «Non rinnova» li chiude subito; se hai sbagliato, «Annulla» li riapre. Dopo «Rinnova», se c'è da pagare, un avviso propone «Registra pagamento».",
+      "vai": "scadenze"
+    },
+    {
+      "titolo": "Una nuova iscrizione senza doppioni",
+      "testo": "Se il nome che scrivi somiglia a quello di un'allieva già presente, sotto compare «È lei: usa la scheda n. …». Il pulsante dice anche l'anno di nascita, se è scritto nella scheda: così due allieve con lo stesso nome non si confondono. Un clic e l'iscrizione è per lei.",
+      "vai": "iscrizione/nuova"
+    },
+    {
+      "titolo": "Pulsanti più calmi, Home più corta",
+      "testo": "«Paga» si chiama «Registra pagamento» e le copie dei dati hanno una riga sola. Nello stile Viola i pulsanti nelle righe sono meno vistosi, in Home vedi più righe di «Da fare» senza scorrere e nel saluto (sul computer) c'è lo spicchio dell'anello del logo.",
+      "vai": "inizio"
+    },
+    {
+      "titolo": "Si legge meglio",
+      "testo": "In Viola i bordi dei pulsanti si vedono di più, la scheda scelta è più chiara e le icone di stato hanno colori più netti. Le frecce di «Da fare» stanno in colonna, le cifre dei Grafici sono più grandi e le pagine ancora vuote hanno un disegno.",
+      "vai": "analisi"
     }
   ],
-  "correzioni": [],
-  "file": "GymArtSegreteria-1.37.1.exe",
-  "sha256": "a22ea08b20e95ca53ac59e475d859345b3bd37601fdc57c6d21990366210b7b1",
-  "dimensione": 10536960
+  "correzioni": [
+    "Un grafico senza dati ora dice che non c'è ancora niente da mostrare, invece di una scala vuota (0, 1, 1, 1).",
+    "In Pagamenti le spiegazioni dicevano che un pagamento si registra solo dalla scheda di un'iscrizione: ora indicano anche «Registra pagamento» in alto (Alt+P) e «Registra» nelle righe di Da incassare.",
+    "In Impostazioni le descrizioni dei gruppi non sono più in grassetto."
+  ],
+  "file": "GymArtSegreteria-1.38.0.exe",
+  "sha256": "22d71afa39ee14a4a13558d897a917330fd0fa4d789de34a572f08d5ae9b7067",
+  "dimensione": 10553344
 }
