@@ -1,48 +1,63 @@
 {
-  "versione": "1.38.0",
-  "data": "2026-12-12",
-  "titolo": "Sportello più chiaro",
+  "versione": "1.39.0",
+  "data": "2026-12-16",
+  "titolo": "Più svelti allo sportello",
   "novita": [
     {
-      "titolo": "Registra pagamento sa chi è aperto",
-      "testo": "Se sei nella scheda di un'allieva o in un'iscrizione, «Registra pagamento» in alto (o Alt+P) propone già lei, e quell'iscrizione. Se devi pagare per un'altra, la cambi nella finestra."
-    },
-    {
-      "titolo": "Importo, Metodo, Data",
-      "testo": "Nella pagina dell'iscrizione il modulo «Nuovo pagamento» ha i campi come la finestra (Importo, Metodo, Data) e, se in Preferenze non c'è un metodo, propone quello dell'ultimo pagamento della famiglia: controllalo prima di salvare."
-    },
-    {
-      "titolo": "«Registra» in Da incassare",
-      "testo": "Ogni riga di Pagamenti › Da incassare ha il suo pulsante «Registra»: apre la finestra del pagamento per quell'iscrizione.",
-      "vai": "pagamenti/da-incassare"
-    },
-    {
-      "titolo": "«Non rinnova» negli abbonamenti scaduti",
-      "testo": "In Scadenze, sugli abbonamenti già scaduti, «Non rinnova» li chiude subito; se hai sbagliato, «Annulla» li riapre. Dopo «Rinnova», se c'è da pagare, un avviso propone «Registra pagamento».",
-      "vai": "scadenze"
-    },
-    {
-      "titolo": "Una nuova iscrizione senza doppioni",
-      "testo": "Se il nome che scrivi somiglia a quello di un'allieva già presente, sotto compare «È lei: usa la scheda n. …». Il pulsante dice anche l'anno di nascita, se è scritto nella scheda: così due allieve con lo stesso nome non si confondono. Un clic e l'iscrizione è per lei.",
+      "titolo": "Le sorelle e il pacchetto Family",
+      "testo": "Se una sorella è già iscritta, la nuova iscrizione propone lo stesso pacchetto Family e lo dice in una riga. Dalla pagina di un'iscrizione «Iscrivi anche la sorella» apre la nuova iscrizione con corso, giorni e telefono già scritti.",
       "vai": "iscrizione/nuova"
     },
     {
-      "titolo": "Pulsanti più calmi, Home più corta",
-      "testo": "«Paga» si chiama «Registra pagamento» e le copie dei dati hanno una riga sola. Nello stile Viola i pulsanti nelle righe sono meno vistosi, in Home vedi più righe di «Da fare» senza scorrere e nel saluto (sul computer) c'è lo spicchio dell'anello del logo.",
+      "titolo": "Rinnovare con le sorelle o con qualche cambio",
+      "testo": "Nella finestra «Rinnova» le sorelle dello stesso pacchetto si rinnovano insieme (togli la spunta se non vuoi) e «Cambia qualcosa» apre la nuova iscrizione con i dati di prima da modificare.",
+      "vai": "scadenze"
+    },
+    {
+      "titolo": "Più rinnovi in un colpo",
+      "testo": "In Scadenze, sul computer, scegli più righe con la casella e premi «Rinnova le scelte» o «Non rinnovano»; «Scegli tutte» le sceglie tutte. Se «Non rinnovano» è un errore, «Annulla» le riporta tra gli scaduti. Sul telefono resta una riga alla volta.",
+      "vai": "scadenze"
+    },
+    {
+      "titolo": "Pagamento della famiglia e ricevuta subito",
+      "testo": "Prima di salvare un pagamento del pacchetto Family vedi la parte di ogni sorella. «Registra e scarica la ricevuta» registra e scarica la ricevuta in un passo solo."
+    },
+    {
+      "titolo": "Certificati più svelti",
+      "testo": "Quando registri un certificato, «Oggi» scrive la data di oggi come rilascio. Per chi non ha ancora consegnato, l'elenco dice da quanti giorni il termine è scaduto.",
+      "vai": "certificati"
+    },
+    {
+      "titolo": "Chi è, in «Da fare»",
+      "testo": "Sotto ogni riga di «Da fare» in Home ci sono i nomi delle persone: capisci subito chi è. Se la seconda copia è ferma da 3 giorni compare una riga con «Fai una copia ora».",
       "vai": "inizio"
     },
     {
-      "titolo": "Si legge meglio",
-      "testo": "In Viola i bordi dei pulsanti si vedono di più, la scheda scelta è più chiara e le icone di stato hanno colori più netti. Le frecce di «Da fare» stanno in colonna, le cifre dei Grafici sono più grandi e le pagine ancora vuote hanno un disegno.",
-      "vai": "analisi"
+      "titolo": "Schede recenti e archiviate nella ricerca",
+      "testo": "In Home e nella ricerca (Ctrl + K, con la casella vuota) trovi le ultime schede aperte. Se le allieve attive trovate sono poche, la ricerca mostra anche quelle archiviate."
+    },
+    {
+      "titolo": "Si apre più in fretta",
+      "testo": "Il logo all'avvio si salta con un clic, un tasto o un tocco. Edge tiene i file del programma finché non cambiano, quindi apre più in fretta; la Home si disegna una volta sola dopo un salvataggio."
+    },
+    {
+      "titolo": "Da incassare con ricerca",
+      "testo": "In Pagamenti › Da incassare puoi cercare con «Cerca», scegliere un «Corso» e vedi per primo chi deve di più. «Avvisa uno alla volta» segue la ricerca.",
+      "vai": "pagamenti/da-incassare"
+    },
+    {
+      "titolo": "Avvisi uno alla volta più chiari",
+      "testo": "Nel titolo vedi «1 di 3»; «L'ho chiamata» segna chi hai sentito al telefono e «Indietro» torna all'ultima. Nei messaggi il nome è «Maria Rossi»; se non è chiaro dove finisce il cognome, resta come nell'archivio.",
+      "vai": "promemoria"
+    },
+    {
+      "titolo": "Copie più sicure",
+      "testo": "In Impostazioni «Controlla tutte le copie» prova ad aprire ogni copia e dice quante allieve, iscrizioni e pagamenti contiene. «Controlla questo computer» avvisa se la copia di oggi ha molte meno allieve (per esempio dopo una grande importazione).",
+      "vai": "impostazioni/dati"
     }
   ],
-  "correzioni": [
-    "Un grafico senza dati ora dice che non c'è ancora niente da mostrare, invece di una scala vuota (0, 1, 1, 1).",
-    "In Pagamenti le spiegazioni dicevano che un pagamento si registra solo dalla scheda di un'iscrizione: ora indicano anche «Registra pagamento» in alto (Alt+P) e «Registra» nelle righe di Da incassare.",
-    "In Impostazioni le descrizioni dei gruppi non sono più in grassetto."
-  ],
-  "file": "GymArtSegreteria-1.38.0.exe",
-  "sha256": "22d71afa39ee14a4a13558d897a917330fd0fa4d789de34a572f08d5ae9b7067",
-  "dimensione": 10553344
+  "correzioni": [],
+  "file": "GymArtSegreteria-1.39.0.exe",
+  "sha256": "e41dcddead0b6b01e6f413baf5b49fccdb4da3d30d964f77020b0ffeacd95f66",
+  "dimensione": 10607104
 }
