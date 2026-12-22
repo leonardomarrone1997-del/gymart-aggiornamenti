@@ -1,63 +1,40 @@
 {
-  "versione": "1.39.0",
-  "data": "2026-12-16",
-  "titolo": "Più svelti allo sportello",
+  "versione": "1.40.0",
+  "data": "2026-12-22",
+  "titolo": "Rinnovo in un passo",
   "novita": [
     {
-      "titolo": "Le sorelle e il pacchetto Family",
-      "testo": "Se una sorella è già iscritta, la nuova iscrizione propone lo stesso pacchetto Family e lo dice in una riga. Dalla pagina di un'iscrizione «Iscrivi anche la sorella» apre la nuova iscrizione con corso, giorni e telefono già scritti.",
-      "vai": "iscrizione/nuova"
-    },
-    {
-      "titolo": "Rinnovare con le sorelle o con qualche cambio",
-      "testo": "Nella finestra «Rinnova» le sorelle dello stesso pacchetto si rinnovano insieme (togli la spunta se non vuoi) e «Cambia qualcosa» apre la nuova iscrizione con i dati di prima da modificare.",
+      "titolo": "Rinnovo e pagamento in una finestra",
+      "testo": "Nella finestra «Rinnova» c'è «Paga adesso» con importo, metodo e data già proposti: «Rinnova e registra il pagamento» fa tutte e due le cose e offre subito la ricevuta compilata. Se non paga ancora, togli la spunta: resta solo il rinnovo.",
       "vai": "scadenze"
     },
     {
-      "titolo": "Più rinnovi in un colpo",
-      "testo": "In Scadenze, sul computer, scegli più righe con la casella e premi «Rinnova le scelte» o «Non rinnovano»; «Scegli tutte» le sceglie tutte. Se «Non rinnovano» è un errore, «Annulla» le riporta tra gli scaduti. Sul telefono resta una riga alla volta.",
-      "vai": "scadenze"
+      "titolo": "«Annulla il rinnovo»",
+      "testo": "Se hai rinnovato per sbaglio, nella scheda dell'allieva e nella pagina dell'iscrizione «Annulla il rinnovo» toglie il periodo nuovo (con i suoi pagamenti, dopo averli elencati) e riapre quello di prima."
     },
     {
-      "titolo": "Pagamento della famiglia e ricevuta subito",
-      "testo": "Prima di salvare un pagamento del pacchetto Family vedi la parte di ogni sorella. «Registra e scarica la ricevuta» registra e scarica la ricevuta in un passo solo."
+      "titolo": "Che cosa stai pagando",
+      "testo": "Nella finestra del pagamento una riga dice quale periodo stai pagando, con le date e quanto resta. Se c'è anche un altro periodo da pagare, lo vedi subito con «Paga questo»."
     },
     {
-      "titolo": "Certificati più svelti",
-      "testo": "Quando registri un certificato, «Oggi» scrive la data di oggi come rilascio. Per chi non ha ancora consegnato, l'elenco dice da quanti giorni il termine è scaduto.",
-      "vai": "certificati"
+      "titolo": "Pagamento family",
+      "testo": "La finestra «Registra pagamento» ha due schede: «Pagamento» per un'allieva sola e «Pagamento family». Nella seconda ci sono già le sorelle del pacchetto: puoi aggiungere un'allieva, toglierne una e cambiare la parte di ciascuna; «Importo» è il totale. Una sorella che il programma non riconosce si può ricordare con «Ricordale come sorelle». Dopo il salvataggio «Annulla» toglie tutto."
     },
     {
-      "titolo": "Chi è, in «Da fare»",
-      "testo": "Sotto ogni riga di «Da fare» in Home ci sono i nomi delle persone: capisci subito chi è. Se la seconda copia è ferma da 3 giorni compare una riga con «Fai una copia ora».",
-      "vai": "inizio"
+      "titolo": "Le ricevute della famiglia insieme",
+      "testo": "In Pagamenti accanto al nome vedi «Family con …». Eliminando una di quelle ricevute puoi eliminarle tutte insieme o solo quella. In Impostazioni › Pagamento family scegli come si divide l'importo (secondo quanto deve ciascuna o in parti uguali) e su quale scheda si apre la finestra.",
+      "vai": "impostazioni/family"
     },
     {
-      "titolo": "Schede recenti e archiviate nella ricerca",
-      "testo": "In Home e nella ricerca (Ctrl + K, con la casella vuota) trovi le ultime schede aperte. Se le allieve attive trovate sono poche, la ricerca mostra anche quelle archiviate."
-    },
-    {
-      "titolo": "Si apre più in fretta",
-      "testo": "Il logo all'avvio si salta con un clic, un tasto o un tocco. Edge tiene i file del programma finché non cambiano, quindi apre più in fretta; la Home si disegna una volta sola dopo un salvataggio."
-    },
-    {
-      "titolo": "Da incassare con ricerca",
-      "testo": "In Pagamenti › Da incassare puoi cercare con «Cerca», scegliere un «Corso» e vedi per primo chi deve di più. «Avvisa uno alla volta» segue la ricerca.",
-      "vai": "pagamenti/da-incassare"
-    },
-    {
-      "titolo": "Avvisi uno alla volta più chiari",
-      "testo": "Nel titolo vedi «1 di 3»; «L'ho chiamata» segna chi hai sentito al telefono e «Indietro» torna all'ultima. Nei messaggi il nome è «Maria Rossi»; se non è chiaro dove finisce il cognome, resta come nell'archivio.",
-      "vai": "promemoria"
-    },
-    {
-      "titolo": "Copie più sicure",
-      "testo": "In Impostazioni «Controlla tutte le copie» prova ad aprire ogni copia e dice quante allieve, iscrizioni e pagamenti contiene. «Controlla questo computer» avvisa se la copia di oggi ha molte meno allieve (per esempio dopo una grande importazione).",
-      "vai": "impostazioni/dati"
+      "titolo": "Il file Excel si salva da solo",
+      "testo": "In Impostazioni › Sicurezza dei dati scegli una cartella (per esempio quella di Google Drive sul computer): dopo ogni salvataggio il programma ci scrive «Gym Art Segreteria.xlsx», aggiornato. Il programma non manda niente su Internet: è Google Drive a portarlo online. Se non riesce a scriverlo, la Home lo dice con «Riprova».",
+      "vai": "impostazioni/sicurezza"
     }
   ],
-  "correzioni": [],
-  "file": "GymArtSegreteria-1.39.0.exe",
-  "sha256": "e41dcddead0b6b01e6f413baf5b49fccdb4da3d30d964f77020b0ffeacd95f66",
-  "dimensione": 10607104
+  "correzioni": [
+    "Nel menu stretto le parole non si spezzano più a metà («Pagamen-ti»), anche sugli schermi bassi."
+  ],
+  "file": "GymArtSegreteria-1.40.0.exe",
+  "sha256": "1b76eccc52a45e7a0f221ac3a27e6cb89681df5c4155c957f396f316ac61bef0",
+  "dimensione": 10680320
 }
