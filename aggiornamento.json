@@ -1,40 +1,23 @@
 {
-  "versione": "1.40.0",
+  "versione": "1.40.1",
   "data": "2026-12-22",
-  "titolo": "Rinnovo in un passo",
+  "titolo": "Ritocchi al pagamento family",
   "novita": [
     {
-      "titolo": "Rinnovo e pagamento in una finestra",
-      "testo": "Nella finestra «Rinnova» c'è «Paga adesso» con importo, metodo e data già proposti: «Rinnova e registra il pagamento» fa tutte e due le cose e offre subito la ricevuta compilata. Se non paga ancora, togli la spunta: resta solo il rinnovo.",
-      "vai": "scadenze"
+      "titolo": "La scheda family segue l'allieva",
+      "testo": "Se nella scheda «Pagamento» cambi allieva, la scheda «Pagamento family» mostra la famiglia della nuova allieva, non quella della prima. Se scegli una sorella che è già nelle righe, le righe restano come le hai lasciate."
     },
     {
-      "titolo": "«Annulla il rinnovo»",
-      "testo": "Se hai rinnovato per sbaglio, nella scheda dell'allieva e nella pagina dell'iscrizione «Annulla il rinnovo» toglie il periodo nuovo (con i suoi pagamenti, dopo averli elencati) e riapre quello di prima."
-    },
-    {
-      "titolo": "Che cosa stai pagando",
-      "testo": "Nella finestra del pagamento una riga dice quale periodo stai pagando, con le date e quanto resta. Se c'è anche un altro periodo da pagare, lo vedi subito con «Paga questo»."
-    },
-    {
-      "titolo": "Pagamento family",
-      "testo": "La finestra «Registra pagamento» ha due schede: «Pagamento» per un'allieva sola e «Pagamento family». Nella seconda ci sono già le sorelle del pacchetto: puoi aggiungere un'allieva, toglierne una e cambiare la parte di ciascuna; «Importo» è il totale. Una sorella che il programma non riconosce si può ricordare con «Ricordale come sorelle». Dopo il salvataggio «Annulla» toglie tutto."
-    },
-    {
-      "titolo": "Le ricevute della famiglia insieme",
-      "testo": "In Pagamenti accanto al nome vedi «Family con …». Eliminando una di quelle ricevute puoi eliminarle tutte insieme o solo quella. In Impostazioni › Pagamento family scegli come si divide l'importo (secondo quanto deve ciascuna o in parti uguali) e su quale scheda si apre la finestra.",
-      "vai": "impostazioni/family"
-    },
-    {
-      "titolo": "Il file Excel si salva da solo",
-      "testo": "In Impostazioni › Sicurezza dei dati scegli una cartella (per esempio quella di Google Drive sul computer): dopo ogni salvataggio il programma ci scrive «Gym Art Segreteria.xlsx», aggiornato. Il programma non manda niente su Internet: è Google Drive a portarlo online. Se non riesce a scriverlo, la Home lo dice con «Riprova».",
+      "titolo": "Il file Excel più sicuro",
+      "testo": "Se la pagina non riesce a preparare il file Excel lo dice e il file successivo si salva lo stesso. Se intanto hai salvato da un'altra finestra o dal telefono, il programma prende i dati nuovi e scrive il file con quelli, invece di mettere un file vecchio sopra quello nuovo.",
       "vai": "impostazioni/sicurezza"
     }
   ],
   "correzioni": [
-    "Nel menu stretto le parole non si spezzano più a metà («Pagamen-ti»), anche sugli schermi bassi."
+    "Un'allieva eliminata non resta più tra le sorelle ricordate delle altre.",
+    "Con la tastiera, nella finestra del pagamento: Tab arriva sulla scheda scelta e le frecce cambiano scheda."
   ],
-  "file": "GymArtSegreteria-1.40.0.exe",
-  "sha256": "1b76eccc52a45e7a0f221ac3a27e6cb89681df5c4155c957f396f316ac61bef0",
-  "dimensione": 10680320
+  "file": "GymArtSegreteria-1.40.1.exe",
+  "sha256": "4ac85dd5d01fc1d40ccf2e1fc125786a2677b1a31f9f4d657f4db14b170e93ff",
+  "dimensione": 10684416
 }
