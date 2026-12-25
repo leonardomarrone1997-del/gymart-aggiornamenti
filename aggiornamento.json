@@ -1,23 +1,54 @@
 {
-  "versione": "1.40.1",
-  "data": "2026-12-22",
-  "titolo": "Ritocchi al pagamento family",
+  "versione": "1.41.0",
+  "data": "2026-12-25",
+  "titolo": "Controllo completo e grafica in HD",
   "novita": [
     {
-      "titolo": "La scheda family segue l'allieva",
-      "testo": "Se nella scheda «Pagamento» cambi allieva, la scheda «Pagamento family» mostra la famiglia della nuova allieva, non quella della prima. Se scegli una sorella che è già nelle righe, le righe restano come le hai lasciate."
+      "titolo": "Tutto più nitido",
+      "testo": "Scritte, icone del menu, simboli del calendario e grafici sono disegnati alla misura giusta per il tuo schermo. L'icona del programma ha un disegno per ogni grandezza: quella piccola è più semplice e si riconosce meglio.",
+      "vai": "analisi"
     },
     {
-      "titolo": "Il file Excel più sicuro",
-      "testo": "Se la pagina non riesce a preparare il file Excel lo dice e il file successivo si salva lo stesso. Se intanto hai salvato da un'altra finestra o dal telefono, il programma prende i dati nuovi e scrive il file con quelli, invece di mettere un file vecchio sopra quello nuovo.",
-      "vai": "impostazioni/sicurezza"
+      "titolo": "Avvisi che non ingannano",
+      "testo": "In basso vedi una spunta quando è andata bene e un triangolo quando c'è da guardare: quello resta finché premi «Ho capito». Se un salvataggio non riesce lo dice una finestra, non un messaggio che sparisce."
+    },
+    {
+      "titolo": "Un prezzo nuovo non cambia il passato",
+      "testo": "Se cambi un prezzo nel Tariffario, i periodi già pagati (anche in parte) o chiusi tengono quello di prima, e la pagina dell'iscrizione lo dice; quelli aperti e non ancora pagati prendono il nuovo. In un pacchetto family, se una sorella ha pagato, il prezzo resta per tutte. Se cambi il nome di una tariffa, le sue iscrizioni la seguono.",
+      "vai": "impostazioni/tariffe"
+    },
+    {
+      "titolo": "Copie di sicurezza più attente",
+      "testo": "Se colleghi una chiavetta o una cartella con una copia di prima che ha più allieve, il programma non la copre: la mette da parte e te lo dice. Se il file dei dati sparisce mentre il programma è aperto, lo rimette al suo posto.",
+      "vai": "impostazioni/dati"
+    },
+    {
+      "titolo": "Chi deve pagare si vede subito",
+      "testo": "In Iscrizioni quello che resta da pagare è in grassetto e «saldato» è in grigio. In Corsi lo stato e il certificato stanno accanto al nome: prima finivano fuori dallo schermo.",
+      "vai": "corsi"
+    },
+    {
+      "titolo": "Promemoria più sicuri",
+      "testo": "Dopo «Fatto» la riga resta al suo posto, così un secondo clic non segna la persona dopo.",
+      "vai": "promemoria"
+    },
+    {
+      "titolo": "Con il testo «Grande»",
+      "testo": "Menu, finestre, anteprime e visita guidata restano dentro lo schermo. La finestra del pagamento non salta più quando cambi scheda.",
+      "vai": "impostazioni/preferenze"
     }
   ],
   "correzioni": [
-    "Un'allieva eliminata non resta più tra le sorelle ricordate delle altre.",
-    "Con la tastiera, nella finestra del pagamento: Tab arriva sulla scheda scelta e le frecce cambiano scheda."
+    "Importando di nuovo il foglio, un'iscrizione a cui hai corretto il tipo o l'inizio, o un pagamento a cui hai corretto la data, non entra due volte.",
+    "Il file di un certificato non si perde più se la finestra si chiude mentre salva.",
+    "Un rinnovo non dà altri 15 giorni a chi non ha mai portato il certificato.",
+    "Con modifiche non salvate, i pulsanti della scheda chiedono prima di salvare.",
+    "«Avvisa uno alla volta»: se ti fermi a metà, chi hai già avvisato non torna in coda.",
+    "«-» o «Non indicato» al posto del telefono o del genitore non legano più due famiglie diverse.",
+    "Gli importi con i centesimi si leggono «683,50», non «683,5».",
+    "Il file per l'assistenza non contiene più il nome dell'utente di Windows."
   ],
-  "file": "GymArtSegreteria-1.40.1.exe",
-  "sha256": "4ac85dd5d01fc1d40ccf2e1fc125786a2677b1a31f9f4d657f4db14b170e93ff",
-  "dimensione": 10684416
+  "file": "GymArtSegreteria-1.41.0.exe",
+  "sha256": "1f3580c294ed8c7b08225aa47c237465bea1a95bf6f6768ffc7f1db704068136",
+  "dimensione": 10747392
 }
